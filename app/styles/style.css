@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+html, body, [class*="css"]{
+    font-family: "Inter", sans-serif;
+}
+
+.stApp{
+    background:#0B1220;
+}
+
+/* Hide Streamlit branding */
+
+#MainMenu,
+header,
+footer{
+    visibility:hidden;
+}
+
+/* Page */
+
+.block-container{
+    max-width:900px;
+    padding-top:2rem;
+    padding-bottom:4rem;
+}
+
+/* Headings */
+
+h1{
+    font-size:3.4rem !important;
+    font-weight:800 !important;
+    text-align:center;
+    color:white !important;
+    margin-bottom:.2rem !important;
+}
+
+.stCaption{
+    text-align:center;
+    color:#94A3B8 !important;
+    font-size:1.05rem !important;
+    margin-bottom:2rem;
+}
+
+h2,h3{
+    color:white !important;
+}
+
+/* Cards */
+
+[data-testid="stVerticalBlockBorderWrapper"]{
+    background:#111827;
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:18px;
+    padding:18px;
+}
+
+/* Upload */
+
+[data-testid="stFileUploader"]{
+    border:2px dashed #334155;
+    border-radius:18px;
+    background:#111827;
+    padding:20px;
+}
+
+/* Image */
+
+.stImage img{
+    border-radius:16px;
+    border:1px solid rgba(255,255,255,.08);
+}
+
+/* Progress */
+
+.stProgress > div > div{
+    background:#10B981 !important;
+}
+
+/* Metric */
+
+[data-testid="metric-container"]{
+    background:#111827;
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:16px;
+    padding:15px;
+}
+
+/* Alerts */
+
+.stAlert{
+    border-radius:16px;
+}
+
+/* Divider */
+
+hr{
+    border-color:#1E293B;
+}
